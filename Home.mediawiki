@@ -1,0 +1,3 @@
+Welcome to the Mike wiki!  
+
+Ce test vérifie le foncTionnement de ce WiKi.
